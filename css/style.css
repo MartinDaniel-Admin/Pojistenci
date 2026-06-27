@@ -1,0 +1,141 @@
+:root {
+    /* Pozadí */
+    --bg-background: #f6f5fa;      
+    --bg-nav: #5782fa;     
+  
+    /* Tlačítka */
+    --tlacitko-main: #0d6efd;     
+    --tlacitko-hover: #3c66e0;
+      
+    /* Rámečky */
+    --border-light: #e5e7eb;
+    --border-dark:#555;
+
+    /* Stavové barvy formuláře*/
+    --uspech: #22c55e;     
+    --chyba: #ef4444;  
+  }
+  
+
+body{
+    background-color: var(--bg-background);
+}
+
+.navigace{
+    background-color: var(--bg-nav);
+}
+
+nav, ul {
+    display:flex;
+    margin-left: 1em;
+    align-self: center;
+}
+.navigace ul li{
+    display:block;
+    padding:1em;
+    text-decoration: none;
+}
+
+section.sekcePojistenci {
+    display:flex;
+    justify-content: center;
+    margin:5rem auto;
+    height: auto;
+}
+
+
+.kontaktni-tabulka {
+    border-collapse: collapse;
+    width: 100%;
+    max-width: 800px;
+    max-height: 50px;
+}
+
+.kontaktni-tabulka th, td {
+    border: 1px solid var(--border-dark);
+    padding: 1em;
+}
+
+.kontaktni-tabulka th {
+    text-align: left;
+    font-weight: bold;
+}
+
+.kontaktni-tabulka td:last-child,
+.kontaktni-tabulka th:last-child {
+    text-align: center;
+    width: 80px;
+}
+
+section.sekceFormular h2{
+  margin-left: 12px;
+}
+
+
+
+.pole {
+    display: flex;
+    flex-direction: column;
+}
+
+label {
+    margin-bottom: 6px;
+    font-weight: 500;
+}
+
+input {
+    padding: 12px;
+    font-size: 16px;
+    border: 1px solid var(--border-light);
+    border-radius: 6px;
+}
+
+input::placeholder {
+    color: #9aa4af;
+}
+
+button {
+    grid-column: 1 / -1;
+    margin: 20px auto 0;
+    padding: 12px 40px;
+    font-size: 16px;
+    background: var(--tlacitko-main);
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: var(--tlacitko-hover);
+}
+
+.sekceFormular {
+    max-width: 730px;
+    margin: 5rem auto;
+
+}
+
+.obsah {
+    display: flex;
+    gap: 40px;
+    align-items: flex-start;
+}
+
+.obsah img {
+    width: 30%;
+    max-width: 200px;
+}
+
+.formular {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px 30px;
+}
+
+input.chyba {
+    border: 2px solid var(--chyba);
+  }
+input.uspech {
+    border: 2px solid var(--uspech);
+  }

@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="cs-cz">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Evidence Pojištění</title>
+    <link rel="stylesheet" href="css/normalizer.css">
+    <link rel="stylesheet" href="css/style.css">
+
+</head>
+
+<body>
+
+    <section class="navigace">
+        <nav class="navbar">
+            <h1>PojištěníApp</h1>
+            <ul>
+                <li class="navList">Pojištěnci</li>
+                <li class="navList">O Aplikaci</li>
+            </ul>
+        </nav>
+    </section>
+
+    
+
+    <section class="sekceFormular">
+        <h2>Nový pojištěnec</h2>
+
+        <div class="obsah">
+            <img src="img/profilePic.webp" alt="Profilová fotka">
+
+            <form class="formular">
+                <div class="pole">
+                    <label for="jmeno">Jméno</label>
+                    <input type="text" id="jmeno" placeholder="Jan" required>
+                </div>
+
+                <div class="pole">
+                    <label for="prijmeni">Příjmení</label>
+                    <input type="text" id="prijmeni" placeholder="Novák" required>
+                </div>
+
+                <div class="pole">
+                    <label for="vek">Věk</label>
+                    <input type="number" id="vek" placeholder="31" required>
+                </div>
+
+                <div class="pole">
+                    <label for="telefon">Telefon</label>
+                    <input type="tel" id="telefon" placeholder="731 584 972" required>
+                </div>
+
+                <button type="submit" id="odeslat">Odeslat</button>
+            </form>
+        </div>
+    </section>
+
+    <section class="sekcePojistenci">
+        <table class="kontaktni-tabulka">
+            <thead>
+                <tr>
+                    <td>Jméno a Přijmení</td>
+                    <td>Telefon</td>
+                    <td>Věk</td>
+                </tr>
+            </thead>
+            <tbody id="seznamPojistencu">
+
+            </tbody>
+        </table>
+    </section>
+    <script src="javascript/Validace.js"></script>
+    <script src="javascript/Pojistenec.js"></script>
+    <script src="javascript/SpravcePojistencu.js"></script>
+    <script src="javascript/script.js"></script>
+</body>
+
+</html>
